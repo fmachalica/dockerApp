@@ -1,0 +1,1 @@
+public record GameDto(int Id, string Name, string Genre, decimal price, DateOnly ReleaseDate);

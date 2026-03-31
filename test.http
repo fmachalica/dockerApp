@@ -1,0 +1,13 @@
+GET http://localhost:5000/games
+###
+POST http://localhost:5000/games
+Content-Type: application/json
+
+{
+    "name": "Gothic 3",
+    "genre": "Computer games",
+    "price": 29.99,
+    "releaseDate": "2006-10-20"
+}
+###
+GET http://localhost:5000/games
